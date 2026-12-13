@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f4c3a">
+<title>Sua planilha está pronta — Desafio 10 Mil 2027</title>
+<meta name="claude:search" content="Página de obrigado do Desafio 10 Mil 2027. Gera e baixa a planilha personalizada com o nome, salário, meta e hábitos que a pessoa respondeu no quiz. Fundo verde-escuro com botão amarelo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,500..700,50&family=Archivo:wdth,wght@100,400..700;112,800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --vault:#0f4c3a;
+  --vault2:#0a3a2c;
+  --coin:#f6c445;
+  --coin-hover:#ffd566;
+  --coral:#e8573f;
+  --ink-muted:#a9c8b9;
+  --ink-soft:#cfe3d9;
+}
+*{box-sizing:border-box;min-width:0}
+body{
+  margin:0;
+  min-height:100svh;
+  background:
+    radial-gradient(920px 540px at 86% -8%,rgba(30,118,91,.7),transparent 64%),
+    radial-gradient(620px 440px at 8% 105%,rgba(10,58,44,.9),transparent 65%),
+    var(--vault);
+  color:#fff;
+  font:17px/1.55 Archivo,system-ui,sans-serif;
+  display:flex;
+  flex-direction:column;
+  padding:0 20px 48px;
+  position:relative;
+  overflow-x:clip;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background-image:
+    linear-gradient(to right,rgba(255,255,255,.028) 1px,transparent 1px),
+    linear-gradient(to bottom,rgba(255,255,255,.028) 1px,transparent 1px);
+  background-size:56px 56px;
+  pointer-events:none;
+}
+.top{
+  position:relative;
+  z-index:1;
+  width:100%;
+  max-width:680px;
+  margin:0 auto;
+  height:72px;
+  display:flex;
+  align-items:center;
+}
+.logo{
+  font:800 18px Archivo,sans-serif;
+  font-stretch:112%;
+  color:#fff;
+  letter-spacing:-.01em;
+}
+.logo b{color:var(--coin)}
+main{
+  position:relative;
+  z-index:1;
+  max-width:680px;
+  width:100%;
+  margin:auto;
+  padding-top:12px;
+}
+h1{
+  font-family:Fraunces,Georgia,serif;
+  font-optical-sizing:auto;
+  font-weight:600;
+  font-size:clamp(34px,5.6vw,54px);
+  line-height:1.04;
+  letter-spacing:-.025em;
+  text-wrap:balance;
+  margin:0 0 14px;
+}
+.lead{
+  color:var(--ink-soft);
+  font-size:18px;
+  margin:0;
+}
+.card{
+  background:rgba(10,58,44,.92);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:22px;
+  padding:8px 24px;
+  margin:26px 0;
+  box-shadow:0 28px 60px -22px rgba(0,0,0,.48);
+}
+.card dl{
+  display:grid;
+  grid-template-columns:auto minmax(0,1fr);
+  margin:0;
+}
+.card dt,
+.card dd{
+  padding:13px 0;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.card dt:last-of-type,
+.card dd:last-of-type{
+  border-bottom:0;
+}
+.card dt{
+  color:var(--ink-muted);
+  padding-right:20px;
+  font-size:15.5px;
+}
+.card dd{
+  margin:0;
+  font-weight:700;
+  text-align:right;
+  font-variant-numeric:tabular-nums;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:58px;
+  padding:0 30px;
+  border-radius:999px;
+  background:var(--coin);
+  color:#10231c;
+  font:700 18px Archivo,sans-serif;
+  border:0;
+  cursor:pointer;
+  text-decoration:none;
+  box-shadow:0 12px 28px -10px rgba(246,196,69,.45);
+  transition:transform .18s cubic-bezier(.16,1,.3,1),background-color .18s,box-shadow .18s;
+}
+.btn:hover{
+  background:var(--coin-hover);
+  transform:translateY(-1px);
+  box-shadow:0 16px 32px -10px rgba(246,196,69,.58);
+}
+.btn:active{transform:scale(.98)}
+.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.btn[disabled]{opacity:.78;cursor:wait;transform:none}
+.btn svg{width:19px;height:19px;flex-shrink:0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.spin{animation:spin .8s linear infinite}
+.small{font-size:14.5px;color:var(--ink-muted);margin-top:12px}
+h2{
+  font-family:Fraunces,Georgia,serif;
+  font-weight:600;
+  font-size:clamp(24px,3.6vw,30px);
+  margin:44px 0 18px;
+  letter-spacing:-.02em;
+}
+ol.steps{
+  list-style:none;
+  padding:0;
+  margin:0 0 24px;
+  display:grid;
+  gap:12px;
+  counter-reset:step;
+}
+ol.steps li{
+  counter-increment:step;
+  display:grid;
+  grid-template-columns:36px minmax(0,1fr);
+  gap:14px;
+  align-items:start;
+  padding:16px 18px;
+  background:rgba(10,58,44,.65);
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:16px;
+  color:var(--ink-soft);
+}
+ol.steps li::before{
+  content:"0" counter(step);
+  font:800 14px Archivo,sans-serif;
+  font-stretch:112%;
+  color:var(--coin);
+  background:rgba(246,196,69,.12);
+  border:1px solid rgba(246,196,69,.28);
+  border-radius:10px;
+  height:32px;
+  display:grid;
+  place-items:center;
+  font-variant-numeric:tabular-nums;
+}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(14px)}
+  to{opacity:1;transform:none}
+}
+.anim{opacity:0;animation:fadeUp .48s cubic-bezier(.16,1,.3,1) forwards}
+.d1{animation-delay:60ms}
+.d2{animation-delay:140ms}
+.d3{animation-delay:220ms}
+@media(max-width:520px){
+  .card{padding:6px 18px}
+  .card dl{grid-template-columns:minmax(0,1fr);gap:2px}
+  .card dt{border-bottom:0;padding-bottom:2px}
+  .card dd{text-align:left;padding-top:0;padding-bottom:13px}
+  .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  .anim{opacity:1;animation:none}
+  .spin{animation:none}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<div class="top"><span class="logo">Desafio <b>10 Mil</b> 2027</span></div>
+<main>
+ <h1 id="h" class="anim">Sua planilha está pronta</h1>
+ <p class="lead anim d1">Ela já vem com as respostas do seu teste. Confira e baixe:</p>
+ <div class="card anim d2"><dl id="dl"></dl></div>
+ <div class="anim d3">
+  <button class="btn" id="dl-btn">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+   <span id="dl-label">Baixar minha planilha</span>
+  </button>
+  <p class="small" id="msg">Abre no Excel, no Google Planilhas e no celular.</p>
+ </div>
+ <h2 class="anim d3">Seus próximos 15 minutos</h2>
+ <ol class="steps anim d3">
+  <li>Abra a planilha e vá na aba Despesas: troque a sugestão pelos seus gastos reais.</li>
+  <li>Na aba Vazamentos, escolha quanto quer reduzir de cada hábito.</li>
+  <li>Veja na aba Meu Plano se a meta cabe e quanto guardar por semana.</li>
+  <li>Separe uma conta só para o desafio. A semana 1 começa segunda, 4 de janeiro.</li>
+ </ol>
+ <p class="small anim d3">Uma cópia sem personalização também está na sua área de membros, caso precise baixar de novo em outro aparelho.</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+{
+const brl = v => "R$ " + Math.round(v).toLocaleString("pt-BR");
+let A = {};
+try { A = JSON.parse(localStorage.getItem("d10k") || "{}"); } catch(e) {}
+// A Cakto devolve o identificador do quiz em ?c=  (URL cadastrada: .../obrigado.html?c={{callback}})
+const cParam = new URLSearchParams(location.search).get("c") || "";
+const mesmoAparelho = !cParam || cParam === A.cid;
+const has = A.salario > 0 && mesmoAparelho;
+const nome = (A.nome || "").slice(0, 30);
+if (nome) document.getElementById("h").textContent = nome + ", sua planilha está pronta";
+const rows = has
+ ? [["Salário",brl(A.salario)],["Meta 2027",brl(A.meta||10000)],["Uber por semana",(A.uber||0)+" corridas"],["Delivery por semana",(A.delivery||0)+" pedidos"],["Lanche na rua",(A.cafe||0)+" vezes por semana"]]
+ : [["Respostas","Não encontramos o seu teste neste aparelho. A planilha vem com um exemplo e você preenche a aba Seus Dados em 2 minutos."]];
+const dl = document.getElementById("dl");
+rows.forEach(([k,v]) => { const t = document.createElement("dt"); t.textContent = k; const d = document.createElement("dd"); d.textContent = v; dl.append(t, d); });
+
+const xmlEsc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
+// Troca o valor de uma célula mantendo o estilo (s="...")
+function setCell(xml, ref, val){
+ const re = new RegExp('<c r="' + ref + '"([^>]*?)(?:/>|>[\\s\\S]*?</c>)');
+ return xml.replace(re, (m, attrs) => {
+  const s = (attrs.match(/s="\d+"/) || [""])[0];
+  return typeof val === "number"
+   ? `<c r="${ref}" ${s} t="n"><v>${val}</v></c>`
+   : `<c r="${ref}" ${s} t="inlineStr"><is><t>${xmlEsc(val)}</t></is></c>`;
+ });
+}
+
+const dlBtn = document.getElementById("dl-btn");
+const dlLabel = document.getElementById("dl-label");
+const iconIdle = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>';
+const iconSpin = '<svg class="spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>';
+const iconDone = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
+
+dlBtn.onclick = async () => {
+ const msg = document.getElementById("msg");
+ msg.textContent = "Montando sua planilha…";
+ dlBtn.disabled = true;
+ dlBtn.firstElementChild.outerHTML = iconSpin;
+ dlLabel.textContent = "Montando sua planilha…";
+ try {
+  const zip = await JSZip.loadAsync(await (await fetch("modelo.xlsx")).arrayBuffer());
+  if (has) {
+   const p2 = "xl/worksheets/sheet2.xml", p4 = "xl/worksheets/sheet4.xml";
+   let s2 = await zip.file(p2).async("string");
+   if (nome) s2 = setCell(s2, "B5", nome);
+   s2 = setCell(s2, "B6", +A.salario);
+   s2 = setCell(s2, "B8", +(A.meta || 10000));
+   s2 = setCell(s2, "B9", A.modelo === "Crescente" ? "Crescente" : "Fixo");
+   zip.file(p2, s2);
+   let s4 = await zip.file(p4).async("string");
+   s4 = setCell(s4, "B5", +(A.uber || 0));
+   s4 = setCell(s4, "B6", +(A.delivery || 0));
+   s4 = setCell(s4, "B7", +(A.cafe || 0));
+   zip.file(p4, s4);
+   // Força o Excel a recalcular tudo ao abrir
+   let wb = await zip.file("xl/workbook.xml").async("string");
+   wb = /<calcPr[^>]*fullCalcOnLoad/.test(wb) ? wb : wb.replace(/<calcPr([^>]*)\/>/, '<calcPr$1 fullCalcOnLoad="1"/>');
+   zip.file("xl/workbook.xml", wb);
+  }
+  const blob = await zip.generateAsync({type:"blob", mimeType:"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"});
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "Desafio 10 Mil 2027" + (nome ? " - " + nome.replace(/[^\p{L}\p{N} ]/gu, "") : "") + ".xlsx";
+  document.body.append(a); a.click(); a.remove();
+  dlBtn.disabled = false;
+  dlBtn.firstElementChild.outerHTML = iconDone;
+  dlLabel.textContent = "Baixar novamente";
+  msg.textContent = "Pronto. Se o download não começou, verifique a pasta Downloads ou baixe pela área de membros.";
+ } catch (e) {
+  dlBtn.disabled = false;
+  dlBtn.firstElementChild.outerHTML = iconIdle;
+  dlLabel.textContent = "Baixar minha planilha";
+  msg.textContent = "Não foi possível montar a planilha neste navegador. Baixe a versão da área de membros e preencha a aba Seus Dados.";
+ }
+};
+}
+</script>
+</body>
+</html>

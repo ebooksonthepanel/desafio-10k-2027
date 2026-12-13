@@ -1,0 +1,8 @@
+{
+  "name": "Desafio 10 Mil 2027",
+  "description": "Quiz interativo e plano personalizado de 52 semanas para juntar até R$ 10 mil em 2027 controlando vazamentos financeiros.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
