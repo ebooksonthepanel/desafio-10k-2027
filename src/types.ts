@@ -1,4 +1,4 @@
-export const CHECKOUT = "https://pay.cakto.com.br/SEU-LINK-AQUI";
+export const CHECKOUT = "https://pay.cakto.com.br/33rs8ad_1459671";
 export const STORAGE_KEY = "d10k";
 
 export type Modelo = "Fixo" | "Crescente";
